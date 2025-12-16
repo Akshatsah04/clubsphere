@@ -1,7 +1,7 @@
 // File: src/components/Signup.jsx
 import { useState } from "react";
 
-export function Signup({ switchMode }) {
+export default function Signup({ switchMode }) {
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -29,10 +29,10 @@ export function Signup({ switchMode }) {
   };
 
   return (
-    <div className="animate-fadeIn space-y-6">
+    <div className="animate-fadeIn space-y-6 flex flex-col items-center justify-center h-dvh">
       <h2 className="text-3xl font-semibold text-center text-gray-800">Create Account</h2>
 
-      <form className="space-y-5" onSubmit={handleSubmit}>
+      <form className="space-y-5 w-3xl flex flex-col items-center justify-center" onSubmit={handleSubmit}>
         <input
           type="text"
           placeholder="Full Name"
@@ -43,7 +43,7 @@ export function Signup({ switchMode }) {
 
         <input
           type="email"
-          placeholder="Email"
+          placeholder="Outlook Mail"
           value={form.email}
           onChange={(e) => setForm({ ...form, email: e.target.value })}
           className="w-full px-4 py-3 rounded-xl bg-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"
@@ -69,7 +69,7 @@ export function Signup({ switchMode }) {
 
         <button
           type="submit"
-          className="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-xl font-medium transition"
+          className="w-2xs bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-xl font-medium transition"
         >
           Sign Up
         </button>

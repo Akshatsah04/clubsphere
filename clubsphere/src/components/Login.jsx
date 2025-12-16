@@ -27,10 +27,10 @@ return (
 <h2 className="text-3xl font-semibold text-center text-gray-800 ">Welcome Back</h2>
 
 
-<form className="space-y-5 w-3xl " onSubmit={handleSubmit}>
+<form className="space-y-5 w-3xl flex flex-col items-center justify-center " onSubmit={handleSubmit}>
 <input
 type="email"
-placeholder="Email"
+placeholder="Outlook Mail"
 value={form.email}
 onChange={(e) => setForm({ ...form, email: e.target.value })}
 className="w-full px-4 py-3 rounded-xl bg-gray-100 focus:outline-none focus:ring-2 focus:ring-indigo-500"
@@ -51,7 +51,7 @@ className="w-full px-4 py-3 rounded-xl bg-gray-100 focus:outline-none focus:ring
 
 <button
 type="submit"
-className="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-xl font-medium transition"
+className="w-2xs bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-xl font-medium transition"
 >
 Login
 </button>
